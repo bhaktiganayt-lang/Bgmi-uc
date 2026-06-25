@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BGMI UC Unlimited Tool</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#000,#111,#222);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+color:white;
+}
+
+.box{
+width:350px;
+background:#1b1b1b;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 0 25px cyan;
+}
+
+h1{
+color:#00ffff;
+font-size:28px;
+}
+
+input{
+width:90%;
+padding:12px;
+margin-top:15px;
+border:none;
+border-radius:10px;
+font-size:18px;
+text-align:center;
+display:none;
+}
+
+button{
+margin-top:20px;
+padding:12px 35px;
+font-size:20px;
+border:none;
+border-radius:30px;
+background:#00bfff;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#0099ff;
+}
+
+#submit{
+display:none;
+}
+
+#result{
+display:none;
+margin-top:25px;
+font-size:26px;
+font-weight:bold;
+color:yellow;
+animation:glow 1s infinite alternate;
+}
+
+@keyframes glow{
+
+from{
+text-shadow:0 0 5px yellow;
+}
+
+to{
+text-shadow:0 0 25px red;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>BGMI UC Unlimited Tool</h1>
+
+<p>Claim your Unlimited UC</p>
+
+<button id="claim">CLAIM</button>
+
+<input type="text" id="uid" placeholder="Enter BGMI UID">
+
+<button id="submit">SUBMIT</button>
+
+<div id="result">
+
+🔥 Vishu 😂<br><br>
+
+1v1 Kar Le<br>
+
+Prince Ke Saath 😎
+
+</div>
+
+</div>
+
+<script>
+
+document.getElementById("claim").onclick=function(){
+
+document.getElementById("uid").style.display="block";
+
+document.getElementById("submit").style.display="inline-block";
+
+};
+
+document.getElementById("submit").onclick=function(){
+
+let uid=document.getElementById("uid").value;
+
+if(uid==""){
+
+alert("Please Enter BGMI UID");
+
+return;
+
+}
+
+document.getElementById("result").style.display="block";
+
+};
+
+</script>
+
+</body>
+</html>
